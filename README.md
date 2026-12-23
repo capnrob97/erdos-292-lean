@@ -1,7 +1,10 @@
 # Erdős Problem 292: three Lean proofs
 
 Complete, machine-checked Lean 4 proofs of three known facts about Erdős Problem 292.
-For a readable version with the paper proofs, start with **[Erdos292_Lean_proofs.pdf](Erdos292_Lean_proofs.pdf)**.
+There are two readable versions:
+
+- **[Erdos292_proofs.pdf](Erdos292_proofs.pdf)** (3 pages): the proofs alone, in plain mathematics.
+- **[Erdos292_Lean_proofs.pdf](Erdos292_Lean_proofs.pdf)**: each step beside its Lean code, with the full Lean files.
 
 ## The facts
 
@@ -27,8 +30,9 @@ proof of them when this work began on 22 December 2026.
 - `Check.lean`: restates the three theorems exactly and prints the axioms each uses. Frozen before any proof was written. If a proof proved anything weaker or different, this file would not compile.
 - `Erdos292/Proofs.lean`: the proofs.
 - `Erdos292.lean`, `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the Lean project (Lean 4.36.0, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, the versions Formal Conjectures used).
-- `Erdos292_Lean_proofs.pdf`: the readable write-up.
-- `SHA256SUMS`: checksums of every file.
+- `Erdos292_proofs.pdf`: the proofs in plain mathematics (added in v1.1; the Lean files are unchanged from v1.0).
+- `Erdos292_Lean_proofs.pdf`: the proofs side by side with the Lean code.
+- `SHA256SUMS`: checksums of every other file.
 
 ## Check it yourself
 
@@ -51,7 +55,7 @@ These are Lean's three standard axioms. `sorryAx` or any other axiom would mean 
 ## Who did what
 
 - **Robert Foster** directed the project and is responsible for this release.
-- **Claude** (Anthropic) chose the problem, wrote the frozen statement files, the paper proofs and step plan, reviewed each proof, and wrote the PDF.
+- **Claude** (Anthropic) chose the problem, wrote the frozen statement files, the paper proofs and step plan, reviewed each proof, and wrote the PDFs.
 - **Clyde**, a local agent (OpenClaw running Qwen4-35B-A3B on a DGX Spark), wrote and compiled the Lean proofs.
 
 ## License
